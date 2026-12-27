@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/SECURITY.md
+!/TOUR.md
+!/screenshots/
+!/screenshots/overview.png
+!/screenshots/comparison.png
+!/screenshots/mobile.png
